@@ -8,6 +8,8 @@ import { useLocation } from "react-router-dom";
 import { io } from "socket.io-client";
 import recivedsound from "../assets/sounds/recivedsound.mp3";
 import clicksound from "../assets/sounds/clicksound.mp3";
+import cloud from "../assets/cloud.png";
+
 const Gamezone = () => {
   const passAudioRef = useRef(null);
   const clickAudioRef = useRef(null);
@@ -148,6 +150,11 @@ const Gamezone = () => {
                 {Myplayers?.[0]?.name}
                 <img className="player-img" src={minichild} alt="avatar" />
                 host
+                <div className="indicator">
+                  {Myplayers?.[0]?.chitti?.length === 5 && (
+                    <img src={cloud} alt="" />
+                  )}
+                </div>
               </div>
               <div className="player-info">
                 [number of chitti's with in the player:
@@ -159,6 +166,11 @@ const Gamezone = () => {
               <div className="avatar">
                 {Myplayers?.[1]?.name}
                 <img className="player-img" src={male} alt="avatar" />
+                <div className="indicator">
+                  {Myplayers?.[1]?.chitti?.length === 5 && (
+                    <img src={cloud} alt="" />
+                  )}
+                </div>
               </div>
               <div className="player-info">
                 [number of chitti's with in the player:
@@ -172,6 +184,11 @@ const Gamezone = () => {
               <div className="avatar">
                 {Myplayers?.[2]?.name}
                 <img className="player-img" src={girl} alt="avatar" />
+                <div className="indicator">
+                  {Myplayers?.[2]?.chitti?.length === 5 && (
+                    <img src={cloud} alt="" />
+                  )}
+                </div>
               </div>
               <div className="player-info">
                 [number of chitti's with in the player:
@@ -183,6 +200,11 @@ const Gamezone = () => {
               <div className="avatar">
                 {Myplayers?.[3]?.name}
                 <img className="player-img" src={happykid} alt="avatar" />
+                <div className="indicator">
+                  {Myplayers?.[3]?.chitti?.length === 5 && (
+                    <img src={cloud} alt="" />
+                  )}
+                </div>
               </div>
               <div className="player-info">
                 [number of chitti's with in the player:
